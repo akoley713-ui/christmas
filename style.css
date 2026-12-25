@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Young+Serif&family=Mukta:wght@400;600&display=swap");
+
+:root {
+  --pine: #173d32;
+  --pine-deep: #102d25;
+  --berry: #a8323a;
+  --paper: #fbf8f1;
+  --ink: #26302c;
+  --brass: #d9ad5b;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font: 1.05rem/1.7 Mukta, sans-serif;
+  background: var(--pine);
+  color: var(--paper);
+  text-align: center;
+}
+
+h1, h2, h3 { font-family: "Young Serif", Georgia, serif; font-weight: 400; line-height: 1.2; }
+
+header { position: sticky; top: 0; z-index: 5; background: var(--pine-deep); }
+header ul { display: flex; justify-content: center; gap: 2rem; list-style: none; padding: .8rem; }
+header a { color: var(--paper); text-decoration: none; }
+header a:hover { border-bottom: 2px solid var(--brass); }
+
+section, main > div { padding: 3.5rem 1.25rem; scroll-margin-top: 3rem; }
+
+h1 { font-size: clamp(2.2rem, 7vw, 4rem); margin: .5rem 0 2rem; }
+h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+h3 { color: var(--brass); }
+
+hero-image { display: block; margin: 0 auto 2rem; max-width: 640px; }
+
+img { max-width: 100%; height: auto; }
+
+/* photos sit like prints stuck on a wall */
+hero-image img, #celebrate > img {
+  background: #fff;
+  padding: 10px 10px 36px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, .35);
+  transform: rotate(-1.5deg);
+}
+#celebrate > img { transform: rotate(2deg); margin: 1.5rem 0; }
+
+button {
+  font: 600 1rem Mukta, sans-serif;
+  background: var(--berry);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: .8rem 1.6rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+button:hover { background: #8d262e; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+
+hr { width: 60%; margin: auto; border: 0; border-top: 2px dashed rgba(217, 173, 91, .5); }
+
+#days, #hours, #minutes, #seconds {
+  display: inline-block;
+  min-width: 2.4ch;
+  margin-right: .8rem;
+  font: 2rem "Young Serif", serif;
+  color: var(--brass);
+  font-variant-numeric: tabular-nums;
+}
+
+/* the letter */
+#about {
+  max-width: 680px;
+  margin: 2rem auto;
+  width: calc(100% - 2rem);
+  padding: 2.5rem 1.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: left;
+  border-radius: 3px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .3);
+}
+#about br { display: none; }
+#about p + p {
+  margin-top: 1.5rem;
+  font: 1.15rem/2rem Kalam, cursive;
+  background: repeating-linear-gradient(transparent 0 calc(2rem - 1px), #cfd9e0 calc(2rem - 1px) 2rem);
+}
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: none;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(8, 22, 18, .8);
+}
+.popup-overlay.open { display: grid; }
+.popup-box {
+  position: relative;
+  width: min(100%, 420px);
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 2rem 1.5rem;
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 8px solid var(--berry);
+  border-radius: 8px;
+}
+.close-popup {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+  margin: 0;
+  padding: 0 .7rem;
+  font-size: 1.6rem;
+  background: none;
+  color: var(--ink);
+}
+.close-popup:hover { background: #eee5d5; }
+.popup-icon { color: var(--brass); font-size: 1.8rem; }
+.popup-subtitle { font: 1rem Kalam, cursive; text-transform: lowercase; }
+
+form { display: grid; gap: .8rem; margin-top: 1rem; }
+input, textarea {
+  width: 100%;
+  font: inherit;
+  padding: .7rem;
+  border: 1px solid #b9b2a3;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+footer { padding: 2rem 1rem; background: var(--pine-deep); font-size: .9rem; }
+
+#snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; }

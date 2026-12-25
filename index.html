@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#celebrate">Celebrate</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <section id="home">
+            <div>
+                <p>Celebrate the joy and warmth of the holiday season!</p>
+                <br>
+                The most wonderful time of the year
+                <h1>A season of Wonder and Magic</h1>
+            </div>
+            <div>
+                <hero-image>
+                    <img src="christmas-hero.jpg" alt="Christmas Celebration">
+                </hero-image>
+            </div>
+            <div>
+                Let the warmth of Christmas fill every corner of your world.
+                <br>
+                <button>Discover the magic</button>
+            </div>
+            <br>
+            <br>
+            <div>
+                ---: Christmas:25th December :---
+            </div>
+        </section>
+        <hr>
+        <div>
+            <h3>----The Magic is Incoming----</h3>
+            <br>
+            <h2>Until Christmas</h2>
+            <p>Every second counts down to the most magical time of the year.</p>
+            <h2>Countdown to Christmas</h2>
+            Days: <span id="days">0</span> Hours: <span id="hours">0</span> Minutes: <span id="minutes">0</span>
+            Seconds: <span id="seconds">0</span>
+        </div>
+
+        <section id="about">
+            <h2>About Christmas</h2>
+            <p>Christmas is a time of joy, love, and celebration. It is a season that brings families and friends
+                together to share in the spirit of giving and kindness.</p>
+            <br>
+            <br>
+            <p>Bohot ho gya English ka gyaan, ab mai tumhe kehna chahta hoon kuch, yahi ki mujhe aapse jald hi milna hai
+                aur eksaath bhot saare time spend karna hai.
+                Lekin mujhe apne future par bhi focus karna hai, mujhe jald hi koi na koi job oppurtunity dhundna hai,
+                kyuki bas tum hi ek aur only nahi ho jo meri job ki wait kar rhe hain, mere apne bhi mere wait kar rhe,
+                mujhe pta hai mai kar lunga but time chaiye, hope that tum samajh paa rhe hoge, mujhe koi return gift
+                dene ki bhi jarurat nahi, mai aaj wish maangta hoon kii mujhe jald hi vagwan apne pao par khade
+                karein...So, thats it!! Enjoy your day dear...gili gili puppi tumko...</p>
+        </section>
+
+        <section id="celebrate">
+            <p>Ye dekho maine gifts laaya aapke liye</p>
+
+            <img src="gifts.jpg" alt="Christmas Gifts" width="300" height="300">
+
+            <br>
+
+            <button id="open-popup">Gift kholo ji</button>
+
+            <!-- Christmas Message Popup -->
+            <div class="popup-overlay" id="popup">
+
+                <div class="popup-box">
+
+                    <button class="close-popup" id="close-popup">
+                        &times;
+                    </button>
+
+                    <div class="popup-icon">✦</div>
+
+                    <p class="popup-subtitle">
+                        A LITTLE CHRISTMAS MAGIC
+                    </p>
+
+                    <h2>Send Your Wishes</h2>
+
+                    <p class="popup-description">
+                        Share your Christmas wishes with us.
+                    </p>
+
+                    <form action="https://formspree.io/f/xvkgoaak" method="POST">
+
+                        <input type="email" name="email" placeholder="Your Email" required>
+
+                        <textarea name="message" placeholder="Write your Christmas message..." rows="5"
+                            required></textarea>
+
+                        <button type="submit">
+                            Send Message ✨
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for Christmas</p>
+        <p>&copy; 2023 Christmas. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
